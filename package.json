@@ -1,0 +1,24 @@
+{
+  "name": "pw-api-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quality Engineering practical task automation scaffold with Playwright UI tests and Jest API tests.",
+  "scripts": {
+    "test": "npm run test:ui && npm run test:api",
+    "test:ui": "playwright test",
+    "test:ui:headed": "playwright test --headed",
+    "test:api": "jest --config jest.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.9.3",
+    "axios": "^1.18.0",
+    "dotenv": "^17.4.2",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}

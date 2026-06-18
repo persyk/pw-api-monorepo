@@ -1,0 +1,31 @@
+# Automated UI Scenarios
+
+Selection rationale:
+- Coverage is risk-based, focused on the core purchase journey (login -> browse -> cart -> checkout)
+  rather than exhaustive testing of a demo app.
+- SauceDemo predefined users are treated as behavior personas: standard_user for happy paths,
+  locked_out_user for negative login coverage.
+- Priority is user-facing behavior and pricing correctness, since a broken checkout or wrong
+  total is the highest-impact failure for this kind of app.
+
+Authentication:
+- Standard user can log in and reach inventory.
+- Locked-out user sees a login error.
+- Invalid credentials show a login error.
+
+Inventory:
+- Product cards show names and prices.
+- Products sort by price low-to-high.
+- Products sort by price high-to-low.
+
+Cart:
+- User can add a product to the cart.
+- Cart badge updates after add/remove.
+- User can remove a product from the cart.
+- Added product is visible in the cart.
+
+Checkout:
+- User can complete checkout with valid customer information.
+- Required checkout fields show validation errors.
+- Product price is consistent across inventory, cart, and checkout overview.
+- Checkout total equals item total plus tax.
